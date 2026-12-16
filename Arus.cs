@@ -25,7 +25,7 @@ namespace KaracsonyiVasar
         public int FizetendoOsszeg()
         {
             int dij = 2500 * MeretNm * BereltNapok;
-            if (Kategoria == "KEZMUVES" || Kategoria == "AJANDEK") dij = 1800 * MeretNm * BereltNapok;
+            if (Kategoria == "KEZMUYES" || Kategoria == "AJANDEK") dij = 1800 * MeretNm * BereltNapok;
             if (Diszkiviligitas) dij += 3000 * BereltNapok;
             if (BereltNapok >= 20) dij = Convert.ToInt32(Math.Round(dij*0.9, 0));
             return dij;
@@ -36,7 +36,7 @@ namespace KaracsonyiVasar
             string kivilagitas = "Kivilágítás nélkül";
             if (Diszkiviligitas) kivilagitas = "Díszkivilágítással";
 
-            return $"{StandNev} ({Kategoria}): {BereltNapok} nap, {MeretNm} nm [{kivilagitas}] - Fizetendő: {kivilagitas} Ft";
+            return $"{StandNev} ({Kategoria}): {BereltNapok} nap, {MeretNm} nm [{kivilagitas}] - Fizetendő: {FizetendoOsszeg()} Ft";
         }
     }
 }
