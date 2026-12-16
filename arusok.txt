@@ -1,0 +1,8 @@
+﻿StandNev;Kategoria;BereltNapok;MeretNm;Diszkivilagitas
+Fűszeres Forralt Bor;GASZTRO;14;12;true
+Angyali Mézeskalács;KEZMUYES;10;8;false
+Télapó Kürtőskalácsa;GASZTRO;21;15;true
+Hópehely Kerámia;KEZMUYES;7;6;true
+Csillagszóró Ajándék;AJANDEK;14;10;false
+Sült Gesztenye Sarok;GASZTRO;24;14;true
+Aranydió Kézműves;KEZMUYES;12;9;false
